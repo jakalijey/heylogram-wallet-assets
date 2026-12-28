@@ -1,0 +1,17 @@
+{
+  "name": "Vestria",
+  "symbol": "VRIA",
+  "type": "BEP20",
+  "decimals": 18,
+  "description": "Vestria (VRIA) is the BEP-20 token of Vestrionis, a DeFi platform for fixed-term BNB and USDC liquidity vaults with soulbound ERC-721 receipts on BNB Smart Chain.",
+  "website": "https://vestrionis.io/",
+  "explorer": "https://bscscan.com/token/0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+  "status": "active",
+  "id": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+  "links": [
+    {
+      "name": "github",
+      "url": "https://github.com/vestrionis"
+    }
+  ]
+}
